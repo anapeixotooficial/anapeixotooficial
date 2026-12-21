@@ -1,12 +1,14 @@
-# 💫 About Me:
-🔭 O que estou construindo:
-Focada em criar plataformas web modernas e inovadoras, enquanto mergulho fundo na reestruturação de redes com SDN e Redes Programáveis.
+#### 👩‍💻 About Me
 
-🌱 O que estou estudando:
-Me especializando em Design Centrado no Usuário (UI/UX) para garantir que cada interface que eu crio seja não apenas funcional, mas intuitiva e acessível.
+Olá! Sou Ana Peixoto, estudante de Redes de Computadores no IFBA e entusiasta da tecnologia.
 
-🎓 Minha trajetória acadêmica:
-Estudante no IFBA, onde me dedico a pesquisas, elaboração de dossiês técnicos e à organização de eventos que movimentam a Ciência e a Tecnologia.
+Gosto de desenvolver projetos, testar ideias e encontrar maneiras de usar a tecnologia para resolver problemas do dia a dia.
+
+Atualmente, trabalho com projetos envolvendo desenvolvimento de software, automação, inteligência artificial, redes e educação.
+
+Também tenho interesse em acessibilidade digital e na criação de ferramentas que tornem o aprendizado mais simples e acessível.
+
+Estou sempre aprendendo, experimentando tecnologias novas e transformando ideias em projetos.
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=500&color=FFB6C1&center=true&vCenter=true&width=600&lines=01010011+01000100+01001110+10101100;11001010+00111010+10101011+010101;Iniciando+Protocolos+SDN...;Configurando+Rotas+de+Rede...;%3E_Sistema+Online!+(%E2%9C%BF%E2%97%A1%E2%80%BF%E2%97%A1)%E2%9C%A8" alt="Terminal Animado da Ana" />
